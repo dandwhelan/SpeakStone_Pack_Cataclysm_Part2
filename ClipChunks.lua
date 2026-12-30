@@ -812,6 +812,7 @@ local C = {
 ["28216_description"]="1465,2598",
 ["28217_description"]="1090,2316",
 ["28218_description"]="1322",
+["28219_description"]="1405",
 ["28221_description"]="1042,2396",
 ["28222_description"]="1474,2305",
 ["28223_description"]="1453",
